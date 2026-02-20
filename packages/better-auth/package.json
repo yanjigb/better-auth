@@ -383,7 +383,7 @@
     "better-sqlite3": "^11.3.0",
     "drizzle-orm": "^0.35.3",
     "happy-dom": "^15.7.4",
-    "hono": "^4.5.4",
+    "hono": "^4.11.10",
     "listhen": "^1.7.2",
     "mongodb": "^6.10.0",
     "mysql2": "^3.11.0",
